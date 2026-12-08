@@ -1,0 +1,105 @@
+/* ============================================================
+   HOME PAGE v2
+   ============================================================ */
+
+.hero {
+  min-height: 90vh;
+  display: flex;
+  align-items: center;
+  padding-top: 150px;
+}
+
+.hero__grid {
+  display: grid;
+  grid-template-columns: 1.2fr 0.8fr;
+  gap: 4rem;
+  align-items: center;
+}
+
+.hero__content { max-width: 700px; }
+
+.hero__name {
+  margin-bottom: 1.5rem;
+}
+
+.hero__role {
+  font-family: var(--font-mono);
+  font-size: 0.85rem;
+  letter-spacing: 0.15em;
+  color: var(--accent-gold);
+  text-transform: uppercase;
+  margin-bottom: 1.5rem;
+}
+
+.hero__bio {
+  font-size: 1.125rem;
+  line-height: 1.8;
+  color: var(--text-muted);
+  margin-bottom: 2.5rem;
+  max-width: 560px;
+}
+
+.hero__actions {
+  display: flex;
+  gap: 1.5rem;
+}
+
+.hero__visual {
+  position: relative;
+  height: 100%;
+  min-height: 400px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.hero__line-art {
+  width: 100%;
+  height: 100%;
+  opacity: 0.4;
+}
+
+/* ── Services Rows ── */
+.services-list {
+  display: flex;
+  flex-direction: column;
+}
+
+.service-row {
+  display: grid;
+  grid-template-columns: 60px 1fr auto;
+  align-items: center;
+  padding: 2.5rem 0;
+  border-bottom: 1px solid var(--border);
+  transition: background 300ms;
+}
+.service-row:first-child { border-top: 1px solid var(--border); }
+.service-row:hover { background: rgba(201,168,76,0.03); }
+
+.service-num {
+  font-family: var(--font-mono);
+  font-size: 0.8rem;
+  color: var(--accent-gold-dim);
+}
+
+.service-title {
+  font-family: var(--font-display);
+  font-size: 2rem;
+  color: var(--text-primary);
+  transition: color 300ms;
+}
+.service-row:hover .service-title { color: var(--accent-gold); }
+
+.service-arrow {
+  color: var(--accent-gold);
+  opacity: 0;
+  transform: translateX(-10px);
+  transition: all 300ms;
+}
+.service-row:hover .service-arrow { opacity: 1; transform: translateX(0); }
+
+@media (max-width: 900px) {
+  .hero__grid { grid-template-columns: 1fr; }
+  .hero__visual { display: none; }
+  .service-title { font-size: 1.5rem; }
+}

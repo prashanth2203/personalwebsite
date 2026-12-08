@@ -1,0 +1,58 @@
+/* ============================================================
+   SKILLS PAGE v2
+   ============================================================ */
+
+.skills-hero {
+  padding-top: 150px;
+  padding-bottom: 4rem;
+}
+
+.skills-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 4rem;
+  margin-top: 4rem;
+}
+
+.skills-group {
+  display: flex;
+  flex-direction: column;
+}
+
+.skills-group-title {
+  font-family: var(--font-mono);
+  font-size: 0.85rem;
+  letter-spacing: 0.15em;
+  color: var(--accent-gold);
+  text-transform: uppercase;
+  margin-bottom: 2rem;
+  padding-bottom: 1rem;
+  border-bottom: 1px solid var(--border);
+}
+
+.skill-list {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+}
+
+.skill-item {
+  font-size: 1.0625rem;
+  color: var(--text-primary);
+  display: flex;
+  align-items: center;
+}
+
+.skill-item::before {
+  content: '';
+  display: block;
+  width: 4px; height: 4px;
+  background: var(--accent-gold);
+  border-radius: 50%;
+  margin-right: 12px;
+  opacity: 0.5;
+}
+
+@media (max-width: 900px) {
+  .skills-grid { grid-template-columns: 1fr; gap: 3rem; }
+}

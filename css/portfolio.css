@@ -1,0 +1,204 @@
+/* ============================================================
+   PORTFOLIO PAGE v5 — SaaS-style Grid Layout
+   ============================================================ */
+
+.portfolio-hero {
+  padding-top: 150px;
+  padding-bottom: 4rem;
+}
+
+/* ── Grid Background ── */
+.portfolio-showcase {
+  display: flex;
+  flex-direction: column;
+  gap: 12rem;
+  padding: 8rem 0;
+  position: relative;
+  /* Grid pattern */
+  background-image: 
+    linear-gradient(var(--border) 1px, transparent 1px),
+    linear-gradient(90deg, var(--border) 1px, transparent 1px);
+  background-size: 60px 60px;
+}
+
+/* ── Project Block V2 ── */
+.project-v2 {
+  display: grid;
+  grid-template-columns: 1fr 1.2fr;
+  gap: 6rem;
+  align-items: center;
+}
+
+.project-v2:nth-child(even) {
+  direction: rtl;
+}
+.project-v2:nth-child(even) > * {
+  direction: ltr;
+}
+
+.project-v2__content {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+.project-v2__meta {
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  letter-spacing: 0.1em;
+}
+
+.project-v2__number {
+  color: var(--accent-gold);
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.project-v2__number::before {
+  content: '';
+  width: 8px;
+  height: 8px;
+  background: #3B82F6; /* Blue dot from reference */
+  border-radius: 50%;
+  display: block;
+}
+
+.project-v2__badge {
+  background: rgba(16, 185, 129, 0.1);
+  color: #10B981;
+  padding: 4px 12px;
+  border-radius: 20px;
+  font-size: 0.65rem;
+  text-transform: uppercase;
+}
+
+.project-v2__title {
+  font-family: var(--font-display);
+  font-size: clamp(2.5rem, 4vw, 3.5rem);
+  line-height: 1.1;
+  color: var(--text-primary);
+}
+
+.project-v2__desc {
+  font-size: 1.1rem;
+  color: var(--text-muted);
+  line-height: 1.7;
+  max-width: 500px;
+}
+
+.project-v2__features {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+}
+
+.project-v2__feature {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  font-size: 0.95rem;
+  color: var(--text-primary);
+  font-weight: 500;
+}
+
+.project-v2__feature i {
+  width: 32px;
+  height: 32px;
+  background: var(--bg-panel);
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--accent-gold);
+  flex-shrink: 0;
+}
+
+.btn-visit {
+  margin-top: 1rem;
+  padding: 1.25rem 2.5rem;
+  background: var(--bg-primary);
+  color: var(--text-primary);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  font-family: var(--font-mono);
+  font-size: 0.85rem;
+  transition: all 300ms var(--ease-out);
+  width: fit-content;
+}
+.btn-visit:hover {
+  background: var(--text-primary);
+  color: var(--bg-primary);
+  transform: translateY(-4px);
+  box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+}
+
+/* ── Browser Mockup ── */
+.browser-mockup {
+  background: var(--bg-secondary);
+  border-radius: 12px;
+  overflow: hidden;
+  border: 1px solid var(--border);
+  box-shadow: 0 30px 60px rgba(0,0,0,0.5);
+  transition: transform 600ms var(--ease-out);
+}
+.browser-mockup:hover {
+  transform: translateY(-10px) scale(1.02);
+}
+
+.browser-mockup__bar {
+  height: 40px;
+  background: var(--bg-panel);
+  border-bottom: 1px solid var(--border);
+  display: flex;
+  align-items: center;
+  padding: 0 1.25rem;
+  gap: 1.5rem;
+}
+
+.browser-mockup__dots {
+  display: flex;
+  gap: 6px;
+}
+.browser-mockup__dots span {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+}
+.browser-mockup__dots span:nth-child(1) { background: #FF5F56; }
+.browser-mockup__dots span:nth-child(2) { background: #FFBD2E; }
+.browser-mockup__dots span:nth-child(3) { background: #27C93F; }
+
+.browser-mockup__address {
+  background: var(--bg-secondary);
+  border: 1px solid var(--border);
+  height: 24px;
+  flex-grow: 1;
+  border-radius: 4px;
+  font-family: var(--font-mono);
+  font-size: 0.65rem;
+  color: var(--text-muted);
+  display: flex;
+  align-items: center;
+  padding: 0 1rem;
+  opacity: 0.6;
+}
+
+.browser-mockup img {
+  width: 100%;
+  display: block;
+  object-fit: cover;
+  aspect-ratio: 16 / 10;
+}
+
+@media (max-width: 1000px) {
+  .project-v2 {
+    grid-template-columns: 1fr;
+    gap: 4rem;
+  }
+  .project-v2:nth-child(even) { direction: ltr; }
+  .portfolio-showcase { gap: 8rem; }
+}

@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portfolio — Prashanth Nitturi</title>
+  <link rel="stylesheet" href="css/variables.css" />
+  <link rel="stylesheet" href="css/reset.css" />
+  <link rel="stylesheet" href="css/global.css" />
+  <link rel="stylesheet" href="css/components.css" />
+  <link rel="stylesheet" href="css/portfolio.css" />
+  <link rel="icon" type="image/svg+xml" href="images/logo.svg" />
+</head>
+<body>
+
+  <header class="nav" role="banner">
+    <a href="index.html" class="nav__logo">
+      <span class="nav__logo-sig">Prashanth Nitturi</span>
+      <span class="nav__logo-sub">AI ENGINEER | LLM APPLICATIONS | FULL-STACK</span>
+    </a>
+    <nav class="nav__links" aria-label="Primary navigation">
+      <a href="index.html" class="nav__link">Home</a>
+      <a href="about.html" class="nav__link">About</a>
+      <a href="portfolio.html" class="nav__link active">Portfolio</a>
+      <a href="experience.html" class="nav__link">Experience</a>
+      <a href="skills.html" class="nav__link">Skills</a>
+      <a href="contact.html" class="nav__link">Contact</a>
+    </nav>
+    <div class="nav__cta">
+      <a href="assets/Prashanth_Nitturi_AI_Engineer_Resume.pdf" class="btn btn-outline" download>Download Resume</a>
+      <a href="contact.html" class="btn btn-primary">Hire Me</a>
+    </div>
+    <button class="nav__hamburger" id="hamburger" aria-label="Toggle menu"><span></span><span></span><span></span></button>
+  </header>
+
+  <div class="nav__mobile-overlay" id="mobileNav">
+    <a href="index.html" class="nav__mobile-link">Home</a>
+    <a href="about.html" class="nav__mobile-link">About</a>
+    <a href="portfolio.html" class="nav__mobile-link">Portfolio</a>
+    <a href="experience.html" class="nav__mobile-link">Experience</a>
+    <a href="skills.html" class="nav__mobile-link">Skills</a>
+    <a href="contact.html" class="nav__mobile-link">Contact</a>
+    
+    <div class="nav__mobile-cta">
+      <a href="contact.html" class="btn btn-primary" style="width: 100%; justify-content: center;">Hire Me</a>
+      <a href="assets/Prashanth_Nitturi_AI_Engineer_Resume.pdf" class="btn btn-outline" style="width: 100%; justify-content: center;" download>Download Resume</a>
+    </div>
+
+    <div class="nav__mobile-footer">
+      <a href="https://www.linkedin.com/in/prashanth-nitturi-59a570267" target="_blank" rel="noopener">LinkedIn</a>
+      <a href="https://github.com/prashanth2203" target="_blank" rel="noopener">GitHub</a>
+      <a href="mailto:nitturiprashanth@gmail.com">Email</a>
+    </div>
+  </div>
+
+  <main>
+    <section class="portfolio-hero container">
+      <div class="eyebrow reveal">Selected Projects</div>
+      <h1 class="display-lg reveal reveal-delay-1">
+        Things I've <span class="italic-accent">built</span>.
+      </h1>
+
+      <div class="portfolio-showcase">
+        
+        <!-- 1. ResumeAI -->
+        <article class="project-v2 reveal">
+          <div class="project-v2__content">
+            <div class="project-v2__meta">
+              <span class="project-v2__number">PRODUCT 01</span>
+              <span class="project-v2__badge">LIVE</span>
+            </div>
+            <h2 class="project-v2__title">ResumeAI</h2>
+            <p class="project-v2__desc">
+              AI recruitment platform I built as sole developer: LLM resume scoring, PDF/DOCX parsing, interview questions generated from the candidate's own projects, and a real-time voice interview loop. Next.js, TypeScript, Supabase, Gemini, NVIDIA NIM, Vercel.
+            </p>
+            <div class="project-v2__features">
+              <div class="project-v2__feature">
+                <i>🎯</i> LLM Resume Scoring
+              </div>
+              <div class="project-v2__feature">
+                <i>🧠</i> AI-Generated Interview Questions
+              </div>
+              <div class="project-v2__feature">
+                <i>🎙️</i> Real-time Voice Interviews (STT / TTS)
+              </div>
+            </div>
+            <a href="https://resumeai-blond.vercel.app/" target="_blank" rel="noopener" class="btn-visit">Visit Live Product ↗</a>
+          </div>
+          <div class="project-v2__visual">
+            <div class="browser-mockup">
+              <div class="browser-mockup__bar">
+                <div class="browser-mockup__dots"><span></span><span></span><span></span></div>
+                <div class="browser-mockup__address">resumeai-blond.vercel.app</div>
+              </div>
+              <img src="images/resumeai-top.jpg" alt="ResumeAI platform">
+            </div>
+          </div>
+        </article>
+
+        <!-- 2. BookMyDarshan -->
+        <article class="project-v2 reveal">
+          <div class="project-v2__content">
+            <div class="project-v2__meta">
+              <span class="project-v2__number">PRODUCT 02</span>
+              <span class="project-v2__badge">LIVE</span>
+            </div>
+            <h2 class="project-v2__title">BookMyDarshan</h2>
+            <p class="project-v2__desc">
+              Pilgrimage booking platform I built end to end as sole developer at Eksper Technologies, cutting booking steps by over 20%.
+            </p>
+            <div class="project-v2__features">
+              <div class="project-v2__feature">
+                <i>🗓️</i> Unified Booking Calendar
+              </div>
+              <div class="project-v2__feature">
+                <i>🏨</i> Verified Stay Partnerships
+              </div>
+              <div class="project-v2__feature">
+                <i>🗺️</i> Guided Pilgrimage Routes
+              </div>
+            </div>
+            <a href="https://www.bookmydarshan.in/" target="_blank" rel="noopener" class="btn-visit">Visit Live Product ↗</a>
+          </div>
+          <div class="project-v2__visual">
+            <div class="browser-mockup">
+              <div class="browser-mockup__bar">
+                <div class="browser-mockup__dots"><span></span><span></span><span></span></div>
+                <div class="browser-mockup__address">bookmydarshan.in</div>
+              </div>
+              <img src="images/bookmydarshan-top.jpg" alt="BookMyDarshan Platform">
+            </div>
+          </div>
+        </article>
+
+        <!-- 3. Ekspertech -->
+        <article class="project-v2 reveal">
+          <div class="project-v2__content">
+            <div class="project-v2__meta">
+              <span class="project-v2__number">PRODUCT 03</span>
+              <span class="project-v2__badge">LIVE</span>
+            </div>
+            <h2 class="project-v2__title">Ekspertech</h2>
+            <p class="project-v2__desc">
+              Corporate web presence for a tech consulting firm. Projecting authority, innovation, and enterprise-grade reliability to global B2B clients.
+            </p>
+            <div class="project-v2__features">
+              <div class="project-v2__feature">
+                <i>⚙️</i> Enterprise Solution Map
+              </div>
+              <div class="project-v2__feature">
+                <i>🏢</i> Global Office Locator
+              </div>
+              <div class="project-v2__feature">
+                <i>💡</i> Case Study Repository
+              </div>
+            </div>
+            <a href="https://ekspertech.com/" target="_blank" rel="noopener" class="btn-visit">Visit Live Product ↗</a>
+          </div>
+          <div class="project-v2__visual">
+            <div class="browser-mockup">
+              <div class="browser-mockup__bar">
+                <div class="browser-mockup__dots"><span></span><span></span><span></span></div>
+                <div class="browser-mockup__address">ekspertech.com</div>
+              </div>
+              <img src="images/ekspertech-top.jpg" alt="Ekspertech Platform">
+            </div>
+          </div>
+        </article>
+
+        <!-- 4. Capletech -->
+        <article class="project-v2 reveal">
+          <div class="project-v2__content">
+            <div class="project-v2__meta">
+              <span class="project-v2__number">PRODUCT 04</span>
+              <span class="project-v2__badge">LIVE</span>
+            </div>
+            <h2 class="project-v2__title">Capletech</h2>
+            <p class="project-v2__desc">
+              Enterprise SaaS interface for a solutions provider. Clear communication of complex service offerings through structured typography and architecture.
+            </p>
+            <div class="project-v2__features">
+              <div class="project-v2__feature">
+                <i>☁️</i> Cloud Infrastructure Suite
+              </div>
+              <div class="project-v2__feature">
+                <i>🔒</i> Security Compliance Panel
+              </div>
+              <div class="project-v2__feature">
+                <i>📈</i> Operational Analytics
+              </div>
+            </div>
+            <a href="https://www.capletech.com/" target="_blank" rel="noopener" class="btn-visit">Visit Live Product ↗</a>
+          </div>
+          <div class="project-v2__visual">
+            <div class="browser-mockup">
+              <div class="browser-mockup__bar">
+                <div class="browser-mockup__dots"><span></span><span></span><span></span></div>
+                <div class="browser-mockup__address">capletech.com</div>
+              </div>
+              <img src="images/capletech-top.jpg" alt="Capletech Platform">
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer container reveal reveal-delay-3">
+    <div class="footer__content">
+      <p class="footer__copy">© Prashanth Nitturi. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/@studio-freight/lenis@1.0.42/bundled/lenis.min.js"></script>
+  <script src="js/global.js"></script>
+</body>
+</html>

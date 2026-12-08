@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact — Prashanth Nitturi</title>
+  <link rel="stylesheet" href="css/variables.css" />
+  <link rel="stylesheet" href="css/reset.css" />
+  <link rel="stylesheet" href="css/global.css" />
+  <link rel="stylesheet" href="css/components.css" />
+  <link rel="stylesheet" href="css/contact.css" />
+  <link rel="icon" type="image/svg+xml" href="images/logo.svg" />
+</head>
+<body>
+
+  <header class="nav" role="banner">
+    <a href="index.html" class="nav__logo">
+      <span class="nav__logo-sig">Prashanth Nitturi</span>
+      <span class="nav__logo-sub">AI ENGINEER | LLM APPLICATIONS | FULL-STACK</span>
+    </a>
+    <nav class="nav__links" aria-label="Primary navigation">
+      <a href="index.html" class="nav__link">Home</a>
+      <a href="about.html" class="nav__link">About</a>
+      <a href="portfolio.html" class="nav__link">Portfolio</a>
+      <a href="experience.html" class="nav__link">Experience</a>
+      <a href="skills.html" class="nav__link">Skills</a>
+      <a href="contact.html" class="nav__link active">Contact</a>
+    </nav>
+    <div class="nav__cta">
+      <a href="assets/Prashanth_Nitturi_AI_Engineer_Resume.pdf" class="btn btn-outline" download>Download Resume</a>
+      <a href="contact.html" class="btn btn-primary">Hire Me</a>
+    </div>
+    <button class="nav__hamburger" id="hamburger" aria-label="Toggle menu"><span></span><span></span><span></span></button>
+  </header>
+
+  <div class="nav__mobile-overlay" id="mobileNav">
+    <a href="index.html" class="nav__mobile-link">Home</a>
+    <a href="about.html" class="nav__mobile-link">About</a>
+    <a href="portfolio.html" class="nav__mobile-link">Portfolio</a>
+    <a href="experience.html" class="nav__mobile-link">Experience</a>
+    <a href="skills.html" class="nav__mobile-link">Skills</a>
+    <a href="contact.html" class="nav__mobile-link">Contact</a>
+    
+    <div class="nav__mobile-cta">
+      <a href="contact.html" class="btn btn-primary" style="width: 100%; justify-content: center;">Hire Me</a>
+      <a href="assets/Prashanth_Nitturi_AI_Engineer_Resume.pdf" class="btn btn-outline" style="width: 100%; justify-content: center;" download>Download Resume</a>
+    </div>
+
+    <div class="nav__mobile-footer">
+      <a href="https://www.linkedin.com/in/prashanth-nitturi-59a570267" target="_blank" rel="noopener">LinkedIn</a>
+      <a href="https://github.com/prashanth2203" target="_blank" rel="noopener">GitHub</a>
+      <a href="mailto:nitturiprashanth@gmail.com">Email</a>
+    </div>
+  </div>
+
+  <main>
+    <section class="contact-hero container">
+      
+      <div class="contact-layout">
+        <!-- Left Side: Typography & Info -->
+        <div class="contact-info-wrapper reveal">
+          <div>
+            <h1 class="contact-large-text">Let's start a<br><span class="italic-accent">conversation.</span></h1>
+            <p class="contact-subtext">Open to full-time AI Engineer and full-stack roles. Hyderabad or remote · 30-day notice.</p>
+          </div>
+
+          <div class="contact-details reveal reveal-delay-1">
+            <div class="contact-line">
+              <span class="contact-label">Email</span>
+              <div class="contact-value">
+                <a href="mailto:nitturiprashanth@gmail.com" class="gold-link">nitturiprashanth@gmail.com</a>
+                <button class="copy-btn" data-copy="nitturiprashanth@gmail.com">Copy</button>
+              </div>
+            </div>
+            
+            <div class="contact-line">
+              <span class="contact-label">Phone</span>
+              <div class="contact-value">
+                <a href="tel:+916305746273" class="gold-link">+91 63057 46273</a>
+                <button class="copy-btn" data-copy="+916305746273">Copy</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right Side: Form -->
+        <div class="contact-form-wrapper reveal reveal-delay-2">
+          <form id="contactForm" class="elegant-form" novalidate>
+            
+            <div class="form-row">
+              <input type="text" id="contactName" name="from_name" class="elegant-input" placeholder="What's your name?" required />
+            </div>
+
+            <div class="form-row">
+              <input type="email" id="contactEmail" name="from_email" class="elegant-input" placeholder="What's your email?" required />
+            </div>
+
+            <div class="form-row">
+              <div class="custom-select" id="contactTypeCustom">
+                <div class="select-trigger">
+                  <span>What are you looking for?</span>
+                  <div class="arrow"></div>
+                </div>
+                <div class="select-options">
+                  <div class="option" data-value="Freelance Project">Freelance Project</div>
+                  <div class="option" data-value="Full-time Opportunity">Full-time Opportunity</div>
+                  <div class="option" data-value="Creative Collaboration">Creative Collaboration</div>
+                  <div class="option" data-value="General Inquiry">General Inquiry</div>
+                </div>
+                <input type="hidden" name="inquiry_type" id="contactType" required>
+              </div>
+            </div>
+
+            <div class="form-row">
+              <textarea id="contactMessage" name="message" class="elegant-textarea" placeholder="Tell me about your project, team, or idea..." required></textarea>
+            </div>
+
+            <button type="submit" id="submitBtn" class="submit-btn">Send Message</button>
+            <p id="formStatus" class="form-status" aria-live="polite"></p>
+
+          </form>
+        </div>
+      </div>
+
+    </section>
+  </main>
+
+  <footer class="footer container reveal reveal-delay-3">
+    <div class="footer__content">
+      <p class="footer__copy">© Prashanth Nitturi. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/@studio-freight/lenis@1.0.42/bundled/lenis.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+  <script src="js/global.js"></script>
+  <script src="js/contact.js"></script>
+</body>
+</html>

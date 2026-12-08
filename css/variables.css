@@ -1,0 +1,40 @@
+/* ============================================================
+   DESIGN SYSTEM — CSS CUSTOM PROPERTIES v2
+   Prashanth Nitturi Portfolio — Complete Redesign
+   ============================================================ */
+
+:root {
+  /* ── Color Palette: Deep Navy + Warm Gold ── */
+  --bg-primary:      #080C18;
+  --bg-secondary:    #0D1225;
+  --bg-panel:        #131A2E;
+  --accent-gold:     #C9A84C;
+  --accent-gold-lt:  #E8C97A;
+  --accent-gold-dim: rgba(201, 168, 76, 0.35);
+  --text-primary:    #F0EAD6;
+  --text-muted:      #6B7A99;
+  --text-subtle:     #3D4A63;
+  --border:          rgba(201, 168, 76, 0.12);
+  --border-muted:    rgba(255, 255, 255, 0.05);
+  --glow:            rgba(201, 168, 76, 0.08);
+
+  /* ── Fonts ── */
+  --font-signature: 'Dancing Script', cursive;
+  --font-display:   'Playfair Display', serif;
+  --font-body:      'Inter', sans-serif;
+  --font-mono:      'Space Mono', monospace;
+
+  /* ── Spacing ── */
+  --nav-height: 76px;
+  --container:  1240px;
+  --gutter:     clamp(1.5rem, 5vw, 5rem);
+
+  /* ── Easing ── */
+  --ease-out:   cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-inout: cubic-bezier(0.65, 0, 0.35, 1);
+
+  /* ── Z-Index ── */
+  --z-nav:     100;
+  --z-modal:   500;
+  --z-overlay: 999;
+}
