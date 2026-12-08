@@ -202,3 +202,13 @@
   .project-v2:nth-child(even) { direction: ltr; }
   .portfolio-showcase { gap: 8rem; }
 }
+
+/* ── Tech stack line ── */
+.project-v2__stack {
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  letter-spacing: 0.04em;
+  line-height: 1.8;
+  color: var(--accent-gold);
+  max-width: 520px;
+}

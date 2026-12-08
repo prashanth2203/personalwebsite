@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 750" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#C9A84C"/>
+    </marker>
+    <pattern id="g" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="rgba(201,168,76,0.06)" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="750" fill="#0D1225"/>
+  <rect width="1200" height="750" fill="url(#g)"/>
+
+  <rect x="40" y="60" width="1120" height="650" rx="14" fill="none" stroke="rgba(201,168,76,0.35)" stroke-dasharray="6 6"/>
+  <text x="64" y="48" fill="#C9A84C" font-family="Consolas, monospace" font-size="18" letter-spacing="3">DOCKER COMPOSE</text>
+
+  <g font-size="26" font-weight="600" fill="#F0EAD6">
+    <rect x="80" y="110" width="300" height="120" rx="10" fill="#131A2E" stroke="rgba(201,168,76,0.4)"/>
+    <text x="230" y="160" text-anchor="middle">Next.js Frontend</text>
+    <rect x="450" y="110" width="300" height="120" rx="10" fill="#131A2E" stroke="rgba(201,168,76,0.4)"/>
+    <text x="600" y="160" text-anchor="middle">Node.js + Express API</text>
+    <rect x="820" y="110" width="300" height="120" rx="10" fill="#131A2E" stroke="rgba(201,168,76,0.4)"/>
+    <text x="970" y="160" text-anchor="middle">PostgreSQL</text>
+    <rect x="820" y="320" width="300" height="120" rx="10" fill="#1B2440" stroke="#C9A84C" stroke-width="2"/>
+    <text x="970" y="370" text-anchor="middle">Python ETL Service</text>
+    <rect x="820" y="540" width="300" height="120" rx="10" fill="#131A2E" stroke="rgba(201,168,76,0.4)"/>
+    <text x="970" y="590" text-anchor="middle">MinIO (S3) Data Lake</text>
+    <rect x="450" y="540" width="300" height="120" rx="10" fill="#131A2E" stroke="rgba(201,168,76,0.4)"/>
+    <text x="600" y="590" text-anchor="middle">Star-Schema Warehouse</text>
+    <rect x="80" y="540" width="300" height="120" rx="10" fill="#131A2E" stroke="rgba(201,168,76,0.4)"/>
+    <text x="230" y="590" text-anchor="middle">Recharts Dashboards</text>
+  </g>
+  <g font-size="18" fill="#8A97B4" text-anchor="middle">
+    <text x="230" y="195">Operational CRUD · Excel import</text>
+    <text x="600" y="195">Prisma ORM · analytics SQL</text>
+    <text x="970" y="195">Operational DB (normalised)</text>
+    <text x="970" y="405">Flask · pandas · SQLAlchemy</text>
+    <text x="970" y="625">Raw timestamped JSON</text>
+    <text x="600" y="625">PostgreSQL · facts + dimensions</text>
+    <text x="230" y="625">Live ETL run console</text>
+  </g>
+
+  <g stroke="#C9A84C" stroke-width="2.5" fill="none" marker-end="url(#a)">
+    <path d="M380 170H446"/>
+    <path d="M750 170H816"/>
+    <path d="M970 230V316"/>
+    <path d="M970 440V536"/>
+    <path d="M870 440L720 536"/>
+    <path d="M560 540V234"/>
+    <path d="M640 234L820 340" stroke-dasharray="7 6"/>
+    <path d="M446 600H384"/>
+  </g>
+  <g font-family="Consolas, monospace" font-size="15" fill="#C9A84C">
+    <text x="985" y="280">extract</text>
+    <text x="985" y="495">load raw</text>
+    <text x="700" y="480">transform + load</text>
+    <text x="575" y="390">read-only</text>
+    <text x="575" y="410">analytics</text>
+    <text x="690" y="262">trigger ETL</text>
+  </g>
+</svg>
